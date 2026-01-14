@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Blocks - Mont Richcon Block Factory</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+
+<header>
+  <h1>Mont Richcon Block Factory</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="order.html">Order</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+  <a href="tel:+233243256913" class="call-now"><i class="fas fa-phone"></i> Call Now</a>
+</header>
+
+<section class="order-form">
+  <h1>Order Blocks</h1>
+
+  <form id="orderForm">
+    <label for="name">Customer Name:</label>
+    <input type="text" id="name" required>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" required>
+
+    <label for="location">Location:</label>
+    <input type="text" id="location" required>
+
+    <label for="product">Product Type:</label>
+    <select id="product" required>
+      <option value="4 Inches Solid Block">4 Inches Solid Block - GHS 4.00</option>
+      <option value="5 Inches Solid Block">5 Inches Solid Block - GHS 6.00</option>
+      <option value="5 Inches Hollow Block">5 Inches Hollow Block - GHS 5.00</option>
+      <option value="6 Inches Solid Block">6 Inches Solid Block - GHS 8.00</option>
+      <option value="8 Inches Solid Block">8 Inches Solid Block - GHS 10.00</option>
+    </select>
+
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" min="100" required>
+
+    <label for="delivery">Delivery Option:</label>
+    <select id="delivery">
+      <option value="delivery">Delivery to Site</option>
+      <option value="pickup">Pickup from Factory</option>
+    </select>
+
+    <div id="price-display">Total Price: GHS 0.00</div>
+
+    <label for="payment">Payment Method:</label>
+    <select id="payment">
+      <option value="mobile">Mobile Money (MTN, Vodafone, AirtelTigo)</option>
+      <option value="cod">Pay on Delivery</option>
+    </select>
+
+    <button type="submit">Submit Order</button>
+  </form>
+
+  <p>Orders will be confirmed via WhatsApp.</p>
+</section>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/233243256913" class="whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script src="script.js"></script>
+</body>
+</html>
